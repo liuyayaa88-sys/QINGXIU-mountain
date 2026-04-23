@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif SC", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-cream: #F4F6F0;
+  --color-cream-dark: #E2E6D8;
+  --color-burgundy: #2F523A;
+  --color-burgundy-dark: #203A28;
+  --color-flax: #8DA38B;
+  --color-ink: #29302A;
+  --color-ink-light: #4A564C;
+}
+
+@layer utilities {
+  .bg-grain {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 100;
+    opacity: 0.2;
+    mix-blend-mode: overlay;
+    background-image: url('https://www.transparenttextures.com/patterns/felt.png');
+  }
+  
+  .glass {
+    background: rgba(234, 227, 213, 0.9);
+    border: 1px solid rgba(45, 41, 38, 0.1);
+  }
+  
+  .vintage-img {
+    mix-blend-mode: luminosity;
+    transition: all 0.7s ease;
+  }
+  
+  .group:hover .vintage-img {
+    mix-blend-mode: normal;
+  }
+}
+
+body {
+  background-color: var(--color-cream);
+  background-image: url('https://www.transparenttextures.com/patterns/parchment.png');
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
